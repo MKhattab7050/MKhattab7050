@@ -6,8 +6,8 @@ IT Network Administrator at **[Global Vision Saudia](https://gvs.com.sa)** (Cisc
 
 ### Selected Work
 
-**[Nigafiy Platform](https://github.com/MKhattab7050/nigafiy-platform)** — `TypeScript` · `Go` · `Electron` · `Next.js` · `PostgreSQL` · `Android MDM`  
-Self-hosted, Windows-first network and endpoint management platform across 7 integrated modules (Hub, Radar, Watch, Guard, Fleet, Mesh, Pulse) — combining LAN/SNMP discovery, deterministic root-cause incident diagnostics, router control, remote desktop/shell/patching, and a full English + Arabic (RTL) interface.
+**[NetPulse Platform](https://github.com/MKhattab7050/netpulse-platform)** — `TypeScript` · `Go` · `Electron` · `Next.js` · `PostgreSQL` · `Android MDM`  
+Self-hosted, Windows-first network and endpoint management platform across 7 integrated modules (Hub, Radar, Watch, Guard, Fleet, Mind, Toolbox) — combining LAN/SNMP discovery, deterministic root-cause incident diagnostics, router control, remote desktop/shell/patching, and a full English + Arabic (RTL) interface.
 
 **[Hostify Desktop](https://github.com/MKhattab7050/Hostify-Desktop)** — `Rust` · `Tauri` · `React` · `SQLite` · `Caddy` · `Cloudflare Tunnel`  
 Windows desktop self-hosting platform: import a folder or ZIP, preview locally, and publish to a custom domain over HTTPS via Cloudflare Tunnel with no router changes or public IP. Built with checksum-verified binaries, Windows Credential Manager token storage, a supervised background engine, and non-destructive DNS publishing.
