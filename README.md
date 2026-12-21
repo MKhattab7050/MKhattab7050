@@ -29,6 +29,6 @@ Full-stack real-time chat platform with multi-room channels and direct messaging
 
 ### Connect
 
-- **LinkedIn:** [linkedin.com/in/mohamed-khattab-it](https://www.linkedin.com/in/mohamed-khattab-it/)
+- **LinkedIn:** [linkedin.com/in/mkhattab7050](https://www.linkedin.com/in/mkhattab7050/)
 - **Company:** [gvs.com.sa](https://gvs.com.sa)
 - **Email:** [Mmkhattab7050@gmail.com](mailto:Mmkhattab7050@gmail.com)
